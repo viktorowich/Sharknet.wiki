@@ -1,1 +1,1 @@
-Welcome to the Sharknet wiki!
+moved to [SharkNet](https://github.com/SharedKnowledge/SharkNet)!
